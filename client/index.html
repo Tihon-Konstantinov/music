@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Плейлист для вечеринки</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Load React and ReactDOM from a CDN.  Using a CDN avoids the
+         need for a build step and keeps the client lightweight. -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <!-- Babel standalone allows us to write JSX directly in the browser.
+         In a production deployment you should transpile ahead of time,
+         but for this demo it's acceptable. -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Our application script.  It is transpiled on the fly by
+         Babel using the type="text/babel" attribute. -->
+    <script type="text/babel" src="app.js"></script>
+  </body>
+</html>
